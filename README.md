@@ -42,7 +42,7 @@ Traditional stadium operations rely on slow, manual communication that breaks do
 Watch the complete demonstration here:
 
 [Demo Video]
-https://drive.google.com/file/d/1Y65eaN-74-sAgVJdUyBDddKp474mSgcD/view?usp=sharing
+https://drive.google.com/file/d/1BtSiMFFrGE6f5HLKoYzVRMrQaImIhQuw/view?usp=sharing
 
 ---
 
